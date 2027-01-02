@@ -1,0 +1,38 @@
+{
+  "episode": 20,
+  "created": "2027-01-02",
+  "published": null,
+  "url": null,
+  "items": [
+    {
+      "id": 46,
+      "hee": 79,
+      "category": "生物",
+      "title": "イカの血液"
+    },
+    {
+      "id": 81,
+      "hee": 90,
+      "category": "言語・言葉",
+      "title": "色の「オレンジ」は果物名が先だった"
+    },
+    {
+      "id": 200,
+      "hee": 82,
+      "category": "歴史",
+      "title": "ミシュランガイドの本当の目的"
+    },
+    {
+      "id": 329,
+      "hee": 86,
+      "category": "言語・言葉",
+      "title": "学ランの「ラン」は、オランダを指す"
+    },
+    {
+      "id": 58,
+      "hee": 79,
+      "category": "生物",
+      "title": "ミツバチのワグルダンス"
+    }
+  ]
+}
